@@ -1,0 +1,8 @@
+Prompting failure analysis
+
+Common categories:
+- no_numeric_answer: model output does not contain a parseable number.
+- incorrect_numeric_answer: output contains a number but it does not match ground truth.
+- format_drift: model gives reasoning but not the requested final answer format.
+
+Run code.ipynb to regenerate counts from live predictions.

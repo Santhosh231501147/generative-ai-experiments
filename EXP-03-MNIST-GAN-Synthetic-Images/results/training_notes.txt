@@ -1,0 +1,4 @@
+GAN training notes
+
+Generated image quality improves with more epochs and GPU runtime.
+Run code.ipynb to regenerate generated_digits.png and loss_curve.png.

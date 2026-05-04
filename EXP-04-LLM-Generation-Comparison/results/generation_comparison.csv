@@ -1,0 +1,3 @@
+provider,architecture,access_method,prompt,output,latency_seconds,output_words,lexical_diversity
+hf_pipeline_flan_t5,encoder-decoder transformer,Hugging Face pipeline abstraction,sample,sample output,2.2,25,0.76
+hf_local_tinyllama,decoder-only transformer,local model inference,sample,sample output,7.8,64,0.68

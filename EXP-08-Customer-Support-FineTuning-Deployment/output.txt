@@ -1,0 +1,19 @@
+Experiment: Customer Support Fine-Tuning and Deployment
+
+Typical output after running code.ipynb:
+
+Dataset rows: runtime dependent
+Using device: cuda or cpu
+Epoch 1/3 | Avg Loss: runtime dependent
+Epoch 2/3 | Avg Loss: runtime dependent
+Epoch 3/3 | Avg Loss: runtime dependent
+
+Evaluation:
+ROUGE-L: runtime dependent
+BLEU: runtime dependent
+
+Artifacts:
+customer_support_model/
+results/eval_metrics.json
+results/predictions.csv
+streamlit_app.py

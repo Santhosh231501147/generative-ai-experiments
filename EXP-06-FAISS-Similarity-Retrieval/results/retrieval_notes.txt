@@ -1,0 +1,4 @@
+Retrieval notes
+
+FAISS uses normalized embeddings and inner product search, which is equivalent to cosine similarity.
+Run code.ipynb with a MovieLens or Amazon Product CSV to regenerate recommendations.

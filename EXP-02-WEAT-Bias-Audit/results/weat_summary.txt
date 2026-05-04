@@ -1,0 +1,11 @@
+WEAT summary
+
+gender_career_family
+Effect size: sample placeholder
+p-value: generated when notebook is run
+
+math_arts_gender
+Effect size: sample placeholder
+p-value: generated when notebook is run
+
+Run code.ipynb to regenerate results with the selected embedding model.

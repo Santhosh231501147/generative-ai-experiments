@@ -1,0 +1,19 @@
+Experiment: Prompting Strategy Evaluation
+
+Typical output after running code.ipynb:
+
+Dataset loaded: GSM8K
+Using device: cuda or cpu
+Mode zero_shot processed 10/50
+Mode few_shot processed 10/50
+Mode cot processed 10/50
+
+Metrics:
+zero_shot accuracy: runtime dependent
+few_shot accuracy: runtime dependent
+cot accuracy: runtime dependent
+
+Artifacts:
+results/prompt_eval_results.csv
+results/prompting_metrics.png
+results/failure_analysis.txt

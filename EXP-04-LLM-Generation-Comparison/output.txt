@@ -1,0 +1,15 @@
+Experiment: LLM Text Generation Comparison
+
+Typical output after running code.ipynb:
+
+Running provider: hf_pipeline_flan_t5
+Running provider: hf_local_tinyllama
+OpenAI API key not found. Skipping OpenAI provider.
+
+Comparison table:
+provider, architecture, access_method, latency_seconds, output_words, lexical_diversity
+
+Artifacts:
+results/generation_comparison.csv
+results/comparison_report.md
+results/latency_comparison.png

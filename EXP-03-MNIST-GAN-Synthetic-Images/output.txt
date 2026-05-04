@@ -1,0 +1,13 @@
+Experiment: MNIST GAN
+
+Typical output after running code.ipynb:
+
+Using device: cuda or cpu
+Epoch 1/10 | D Loss: runtime dependent | G Loss: runtime dependent
+...
+Epoch 10/10 | D Loss: runtime dependent | G Loss: runtime dependent
+
+Artifacts:
+results/generated_digits.png
+results/loss_curve.png
+results/training_log.csv

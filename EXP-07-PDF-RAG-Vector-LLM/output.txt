@@ -1,0 +1,17 @@
+Experiment: PDF RAG
+
+Typical output after running code.ipynb:
+
+Using device: cuda or cpu
+Uploaded PDF: research_paper.pdf
+Total chunks indexed: runtime dependent
+
+Question:
+What is the main contribution of this paper?
+
+Answer:
+Runtime dependent answer grounded in retrieved context.
+
+Artifacts:
+results/retrieved_contexts.txt
+results/rag_answer.txt

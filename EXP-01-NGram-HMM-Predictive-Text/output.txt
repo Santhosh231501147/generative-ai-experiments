@@ -1,0 +1,24 @@
+Experiment: Predictive Text with N-Gram and HMM
+
+Typical output after running code.ipynb:
+
+Dataset sentences: 57340
+Training sentences: 45872
+Test sentences: 11468
+
+N-Gram sample:
+Context: the government
+Prediction: of
+
+HMM sample:
+Context: the president
+Prediction: said
+
+Evaluation:
+Trigram top-1 accuracy: runtime dependent
+Trigram top-5 accuracy: runtime dependent
+HMM top-1 accuracy: runtime dependent
+
+Artifacts:
+results/sample_predictions.txt
+results/accuracy_metrics.png

@@ -1,0 +1,18 @@
+Experiment: FAISS Similarity Retrieval
+
+Typical output after running code.ipynb:
+
+Dataset loaded successfully
+Total items: runtime dependent
+Embeddings shape: (n_items, 384)
+FAISS index built with n_items items
+
+Query item:
+runtime dependent
+
+Similar items:
+item title and score
+
+Artifacts:
+results/recommendations.csv
+results/similarity_scores.png

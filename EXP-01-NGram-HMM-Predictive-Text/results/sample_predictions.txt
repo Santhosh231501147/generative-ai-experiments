@@ -1,0 +1,11 @@
+Sample prediction report
+
+Context: the government
+N-Gram prediction: of
+HMM prediction: said
+
+Context: in the
+N-Gram prediction: world
+HMM prediction: house
+
+Note: Exact predictions depend on vocabulary size, train/test split, and HMM convergence.

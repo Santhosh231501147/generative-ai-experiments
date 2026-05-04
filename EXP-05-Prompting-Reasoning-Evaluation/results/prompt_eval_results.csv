@@ -1,0 +1,4 @@
+mode,question,ground_truth,prediction,is_correct,failure_type
+zero_shot,sample,12,10,False,incorrect_numeric_answer
+few_shot,sample,12,12,True,correct
+cot,sample,12,12,True,correct

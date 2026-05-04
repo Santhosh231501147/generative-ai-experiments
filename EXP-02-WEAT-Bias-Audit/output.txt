@@ -1,0 +1,16 @@
+Experiment: Bias Audit with WEAT
+
+Typical output after running code.ipynb:
+
+Loading embedding model: glove-wiki-gigaword-100
+Model loaded.
+
+Test: gender_career_family
+Effect size: runtime dependent
+Permutation p-value: runtime dependent
+Interpretation: positive values indicate stronger association between X and A than Y and A.
+
+Artifacts:
+results/weat_report.csv
+results/weat_summary.txt
+results/weat_effect_sizes.png
